@@ -150,10 +150,21 @@ The TechSci Research report segments the market by grade, application and region
 
 ### 4.1 By Grade
 
-| Grade | Main characteristics and uses |
+| Segment | Market coverage and role |
 |---|---|
-| Fertilizer grade | Primarily used in phosphate fertilizer and complex fertilizer manufacturing |
-| Technical grade | Used across selected industrial applications, including metal treatment, water treatment and other chemical processes |
+| **Grade – Fertilizer** | Primarily used in phosphate fertilizer and complex fertilizer manufacturing; identified as the fastest-growing grade segment |
+| **Grade – Technical** | Used across selected industrial applications, including metal treatment, water treatment and other chemical processes |
+| **Application – Fertilizers** | Production of phosphate and complex fertilizers |
+| **Application – Pharmaceutical** | pH adjustment and use in selected phosphate compounds and formulations |
+| **Application – Food & Beverage** | Acidulant and acidity regulator in permitted applications |
+| **Application – Detergent** | Input for selected phosphate-based chemical formulations |
+| **Application – Metal Treatment** | Cleaning, surface preparation and corrosion-related treatment |
+| **Application – Water Treatment** | pH adjustment and selected treatment processes |
+| **Application – Others** | Additional industrial and chemical applications |
+| **Region – West India** | Largest regional market, supported by ports and chemical/fertilizer manufacturing clusters |
+| **Region – North India** | Demand linked to fertilizer distribution and agricultural consumption |
+| **Region – East India** | Fertilizer and industrial demand, with scope for supply-chain development |
+| **Region – South India** | Industrial and agricultural applications support regional consumption |
 
 <div align="justify">
 
@@ -163,15 +174,7 @@ Fertilizer grade is identified as the fastest-growing segment. Demand is closely
 
 ### 4.2 By Application
 
-| Application | Role of phosphoric acid |
-|---|---|
-| Fertilizers | Production of phosphate and complex fertilizers |
-| Pharmaceutical | pH adjustment and use in selected phosphate compounds and formulations |
-| Food & Beverage | Acidulant and acidity regulator in permitted applications |
-| Detergent | Input for selected phosphate-based chemical formulations |
-| Metal Treatment | Cleaning, surface preparation and corrosion-related treatment |
-| Water Treatment | pH adjustment and selected treatment processes |
-| Others | Additional industrial and chemical applications |
+**Key application segments** include fertilizers, pharmaceuticals, food and beverages, detergents, metal treatment, water treatment and other industrial uses. Fertilizers remain the core application area, while non-fertilizer uses may require different grades, purity levels, certifications and customer qualification processes.
 
 <div align="justify">
 
@@ -181,12 +184,7 @@ Fertilizer manufacturing remains the core application area. Other applications o
 
 ### 4.3 By Region
 
-| Region | Market characteristics |
-|---|---|
-| West India | Largest regional market, supported by ports and chemical/fertilizer manufacturing clusters |
-| North India | Demand linked to fertilizer distribution and agricultural consumption |
-| East India | Relevant fertilizer and industrial demand, with scope for supply-chain development |
-| South India | Industrial and agricultural applications support regional consumption |
+The report covers **North, East, West and South India**. West India is identified as the largest regional market, supported by established industrial and fertilizer clusters and port connectivity. North, East and South India contribute through fertilizer distribution, agricultural demand and industrial applications.
 
 <div align="justify">
 
@@ -318,13 +316,7 @@ Investments in process optimisation, energy efficiency, automation and by-produc
 
 ### 8.5 Investor Takeaways
 
-| Opportunity area | What to evaluate |
-|---|---|
-| New acid capacity | Project status, commissioning date, feedstock access and utilisation |
-| Import substitution | Delivered cost versus imported material and long-term supply contracts |
-| Specialty grades | Purity standards, customer qualification and achievable selling prices |
-| Integrated fertilizer operations | Downstream demand, operating efficiency and capital intensity |
-| Environmental improvements | Compliance requirements, waste handling and commercially viable by-product use |
+Investor due diligence should focus on five areas: **new acid capacity** (project status, commissioning and utilisation); **import substitution** (delivered cost and supply contracts); **specialty grades** (purity standards and customer qualification); **fertilizer integration** (downstream demand and capital intensity); and **environmental performance** (compliance and by-product management).
 
 <div align="justify">
 
