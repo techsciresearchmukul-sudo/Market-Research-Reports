@@ -183,11 +183,14 @@ The TechSci Research report analyses the market across vehicle type, propulsion 
 
 ### 4.1 By Vehicle Type
 
-| Vehicle type | Market role and buyer appeal |
+| Segment | Categories covered / market role |
 |---|---|
-| Hatchback | Accessible entry-level option for city use and first-time buyers |
-| Sedan | Offers a separate boot and passenger comfort for personal and family use |
-| SUV/MPV | Fastest-growing segment, supported by demand for space, higher seating and versatility |
+| Vehicle type | Hatchback, Sedan, SUV/MPV; SUV/MPV is the fastest-growing segment |
+| Propulsion type | Petrol, Diesel, Electric, Others |
+| Sales medium | Online, Offline |
+| Vendor type | Organised, Unorganised |
+| Sales channel | Dealerships/Brokers, Customer-to-Customer (C2C) |
+| Region | North, East, West and South India; North is the largest regional market |
 
 <div align="justify">
 
@@ -204,10 +207,7 @@ The SUV/MPV segment is identified as the fastest-growing vehicle category. Deman
 
 ### 4.3 By Sales Medium
 
-| Sales medium | Description |
-|---|---|
-| Online | Digital marketplaces, platform listings and online-led customer enquiries |
-| Offline | Physical dealerships, local dealers, brokers and in-person transactions |
+The sales-medium segmentation covers **online** and **offline** channels. Online platforms support discovery and comparison, while offline channels remain important for physical inspection, negotiation, test drives and handovers. Many businesses combine both approaches to support the complete customer journey.
 
 <div align="justify">
 
@@ -230,12 +230,7 @@ The choice of channel depends on the buyer’s preference for convenience, negot
 
 ### 4.6 By Region
 
-| Region | Market characteristics |
-|---|---|
-| North India | Largest regional market, supported by demand across major urban and surrounding markets |
-| East India | Opportunities through expanding vehicle ownership and local dealer networks |
-| West India | Demand supported by established urban centres and organised automotive businesses |
-| South India | Diverse passenger-car demand and opportunities for digital and dealership-led sales |
+The report covers **North, East, West and South India**. North India is identified as the largest regional market. Demand across regions is influenced by vehicle ownership patterns, replacement cycles, local regulations, income levels, financing availability and the strength of dealer networks.
 
 <div align="justify">
 
