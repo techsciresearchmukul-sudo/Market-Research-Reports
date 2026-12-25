@@ -1,0 +1,45 @@
+name: Publish Markdown to Blogger
+
+on:
+  workflow_dispatch:
+    inputs:
+      markdown_file:
+        description: "Path to the Markdown article in this repository"
+        required: true
+        default: "blogger/articles/sample.md"
+      publish_live:
+        description: "Publish immediately or save as draft"
+        required: true
+        type: choice
+        options:
+          - "false"
+          - "true"
+        default: "false"
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install google-api-python-client google-auth google-auth-httplib2 markdown python-frontmatter
+
+      - name: Create Blogger post
+        env:
+          GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+          GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
+          BLOGGER_BLOG_ID: ${{ vars.BLOGGER_BLOG_ID }}
+          PUBLISH_LIVE: ${{ inputs.publish_live }}
+        run: |
+          python scripts/publish_to_blogger.py "${{ inputs.markdown_file }}"
