@@ -1,0 +1,46 @@
+name: Publish Markdown to DEV.to
+
+on:
+  workflow_dispatch:
+    inputs:
+      markdown_file:
+        description: "Path to the Markdown article in the repository"
+        required: true
+        default: "devto/articles/sample.md"
+      publish_live:
+        description: "Publish immediately (true) or save as draft (false)"
+        required: true
+        type: choice
+        options:
+          - "false"
+          - "true"
+        default: "false"
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install requests python-frontmatter
+
+      - name: Publish article
+        env:
+          DEVTO_API_KEY: ${{ secrets.DEVTO_API_KEY }}
+          PUBLISH_LIVE: ${{ inputs.publish_live }}
+        run: |
+          if [ -z "$DEVTO_API_KEY" ]; then
+            echo "Missing repository secret DEVTO_API_KEY"
+            exit 1
+          fi
+          python scripts/publish_to_devto.py "${{ inputs.markdown_file }}"
