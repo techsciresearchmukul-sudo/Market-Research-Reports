@@ -10,9 +10,7 @@ Add these repository secrets under Settings → Secrets and variables → Action
 - `GOOGLE_CLIENT_SECRET`
 - `GOOGLE_REFRESH_TOKEN`
 
-Add this repository variable:
-
-- `BLOGGER_BLOG_ID`
+The existing Blogger Blog ID is already configured in the workflow, so no Blog ID variable is needed.
 
 Use a Google OAuth 2.0 Web/Desktop client configured in Google Cloud Console. Enable the Blogger API v3, configure the OAuth consent screen, and obtain a refresh token for the Google account that owns the Blogger blog with the scope `https://www.googleapis.com/auth/blogger`. Never commit credentials or paste them into chat.
 
