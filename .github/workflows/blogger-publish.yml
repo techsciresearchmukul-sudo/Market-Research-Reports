@@ -39,7 +39,7 @@ jobs:
           GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
           GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
           GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
-          BLOGGER_BLOG_ID: ${{ vars.BLOGGER_BLOG_ID }}
+          BLOGGER_BLOG_ID: "3096343727097413410"
           PUBLISH_LIVE: ${{ inputs.publish_live }}
         run: |
           python scripts/publish_to_blogger.py "${{ inputs.markdown_file }}"
